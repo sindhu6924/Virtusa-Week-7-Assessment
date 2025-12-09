@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+    align-items:center;
+    background:#002855;
+    color:white;
+}
+.logo{
+    font-size:26px;
+    font-weight:700;
+}
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+.nav-icons i{
+    margin-left:15px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.banner{
+    background:url("banner.jpg") no-repeat center/cover;
+    height:250px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-shadow:2px 2px 8px black;
+}
+.banner h1{ font-size:45px;}
+.banner p{ font-size:20px;}
+
+.account-container{
+    padding:30px;
+}
+.account-card{
+    border:2px solid #ddd;
+    padding:25px;
+    width:60%;
+    margin:auto;
+    border-radius:10px;
+}
+.account-buttons button{
+    margin:10px;
+    padding:10px 15px;
+    background:#002855;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+}
+
+.txn-section { padding:30px; }
+.txn-table{
+    width:100%;
+    border-collapse:collapse;
+}
+.txn-table th, .txn-table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+.success{
+    background:green;
+    color:white;
+    padding:4px 12px;
+    border-radius:8px;
+}
+
+/* Partner slider */
+.partners{
+    padding:30px;
+    text-align:center;
+}
+.logo-slider{
+    display:flex;
+    gap:40px;
+    animation:slide 10s linear infinite;
+}
+@keyframes slide{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-300px);}
+}
+
+/* Newsletter */
+.newsletter{
+    text-align:center;
+    padding:30px;
+}
+.newsletter input{
+    padding:10px;
+    width:280px;
+}
+.newsletter button{
+    padding:10px 20px;
+    background:#002855;
+    color:white;
+    border:none;
+}
+
+/* Services */
+.services{
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    padding:40px;
+}
+.service-box{
+    text-align:center;
+}
+.service-box i{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+/* Footer */
+footer{
+    background:#002855;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+.social-icons i{
+    margin:10px;
+    font-size:20px;
+}
